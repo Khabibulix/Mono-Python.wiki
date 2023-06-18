@@ -107,6 +107,6 @@ I'll begin with the adding button, here is how i want the app to work for this b
 
 ![Sans titre](https://github.com/Khabibulix/Mono-Python/assets/80721211/626036c1-4171-4205-b423-8b1c2293360b)
 
-My function is technically correct, but the app is not "waiting" for my click. It occured when the app is launched which is NOT what i wanted.
+My function is technically correct, but the app is not "waiting" for my click. It occured when the app is launched which is NOT what i wanted. I choosed to make my keybinding with button.bind() instead of button(command=button_function) and it is working perfectly. My app is now correctly checking if the input is working, i can now continue.
 
 

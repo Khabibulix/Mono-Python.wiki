@@ -102,3 +102,11 @@ Working on layout, i hardcoded my bar's width, which was the issue of yesterday.
 ![Sans titre](https://github.com/Khabibulix/Mono-Python/assets/80721211/5c8bc9a6-15ef-43f2-9773-8ef7787a9cb0)
 
 I'm happy that the output file is displayed correctly for now.
+
+I'll begin with the adding button, here is how i want the app to work for this button:
+
+![Sans titre](https://github.com/Khabibulix/Mono-Python/assets/80721211/626036c1-4171-4205-b423-8b1c2293360b)
+
+My function is technically correct, but the app is not "waiting" for my click. It occured when the app is launched which is NOT what i wanted.
+
+

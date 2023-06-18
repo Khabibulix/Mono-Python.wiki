@@ -88,8 +88,17 @@ A week will be sufficient for coding that, maybe one or two days more to fix dis
 ### 15/06/2023
 
 Today, i only made some layout, Tkinter is easy to work with. Below is what is managed to do, it is quite ugly but i'm proud of my placement, the code is not too redundant which add in clarity:
+
 ![Sans titre](https://github.com/Khabibulix/Mono-Python/assets/80721211/7ec3e760-60d6-4276-982e-ffcf5648c257)
 
 ### 17/06/2023
 
 Working on search bar, i'm encountering some issues. I'm thinking about the bar's width which is exceeding the container's width, don't know why but i'll fix it.
+
+### 18/06/2023
+
+Working on layout, i hardcoded my bar's width, which was the issue of yesterday. Today, i'm struggling with my buttons, i want a nice horizontal menu but i don't have any weapons like CSS Grid or Flexbox. I don't know yet how to dispose my containers how i want it. Here is where i am currently:
+
+![Sans titre](https://github.com/Khabibulix/Mono-Python/assets/80721211/5c8bc9a6-15ef-43f2-9773-8ef7787a9cb0)
+
+I'm happy that the output file is displayed correctly for now.

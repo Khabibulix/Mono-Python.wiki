@@ -109,4 +109,11 @@ I'll begin with the adding button, here is how i want the app to work for this b
 
 My function is technically correct, but the app is not "waiting" for my click. It occured when the app is launched which is NOT what i wanted. I choosed to make my keybinding with button.bind() instead of button(command=button_function) and it is working perfectly. My app is now correctly checking if the input is working, i can now continue.
 
+### 19/06/2023
+
+Today i linked my GUI with my adding_button. It is now working, i can modify the content of the text file, but there is a problem. I keep on adding my book multiple times, i think this is because i call my library.adding_method three times in total, i'll need to find a solution that meets my needs and Python's:
+![Sans titre](https://github.com/Khabibulix/Mono-Python/assets/80721211/7ac977e7-2c63-4615-8fa0-b3d0885a21d7)
+
+
+
 

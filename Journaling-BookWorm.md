@@ -124,6 +124,9 @@ I'm only grabbing the return value for my function, my adding function is workin
 
 I'm encountering issues with the deletion method. I wanted the user to enter the correct name for the book which will be deleted, but entering the number will be sufficient, and less painful for the user. I'll correct it tomorrow.
 
+Currently, i'm trying to make my deletion_method to work. My stack trace is pretty nasty, i don't understand why i can't grab correctly the line of the book that i want to be deleted. Maybe i'm missing something or maybe i need a quick fix on how to manage files with readlines(). Is this an array? Another data structure? Don't know what i'm working with, it's enough for today...
+
+![Sans titre](https://github.com/Khabibulix/Mono-Python/assets/80721211/3737302c-3e1f-488b-b7e2-e1812de40147)
 
 
 

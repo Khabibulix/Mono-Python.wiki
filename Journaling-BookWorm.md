@@ -114,6 +114,17 @@ My function is technically correct, but the app is not "waiting" for my click. I
 Today i linked my GUI with my adding_button. It is now working, i can modify the content of the text file, but there is a problem. I keep on adding my book multiple times, i think this is because i call my library.adding_method three times in total, i'll need to find a solution that meets my needs and Python's:
 ![Sans titre](https://github.com/Khabibulix/Mono-Python/assets/80721211/7ac977e7-2c63-4615-8fa0-b3d0885a21d7)
 
+### 21/06/2023
+
+I found a way to write only once the user input, i stocked my function in a variable like this:
+
+![Sans titre](https://github.com/Khabibulix/Mono-Python/assets/80721211/5c3c4fcf-5c31-4f9e-9668-35d3eedbea41)
+
+I'm only grabbing the return value for my function, my adding function is working and the content of the file is displayed kinda dynamically.
+
+I'm encountering issues with the deletion method. I wanted the user to enter the correct name for the book which will be deleted, but entering the number will be sufficient, and less painful for the user. I'll correct it tomorrow.
+
+
 
 
 

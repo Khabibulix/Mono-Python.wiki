@@ -128,6 +128,13 @@ Currently, i'm trying to make my deletion_method to work. My stack trace is pret
 
 ![Sans titre](https://github.com/Khabibulix/Mono-Python/assets/80721211/3737302c-3e1f-488b-b7e2-e1812de40147)
 
+### 22/06/2023
+
+I'm stuck, I don't understand my mistake in my deletion method. I'm currently printing the length of my output_file to see if the number in my user input is included, but the length seems arbitrary, sometimes of 9, sometimes of 0, even if i'm not altering the file.
+
+![Sans titre](https://github.com/Khabibulix/Mono-Python/assets/80721211/4df30ff0-6393-46be-828d-4f201d1089f0)
+
+Most of the time i'm not passing the if check when i compare it to my file length... I'm full time on debugging mode today, i don't see where the mistake is for now.
 
 
 

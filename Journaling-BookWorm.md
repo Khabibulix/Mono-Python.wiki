@@ -134,7 +134,10 @@ I'm stuck, I don't understand my mistake in my deletion method. I'm currently pr
 
 ![Sans titre](https://github.com/Khabibulix/Mono-Python/assets/80721211/4df30ff0-6393-46be-828d-4f201d1089f0)
 
-Most of the time i'm not passing the if check when i compare it to my file length... I'm full time on debugging mode today, i don't see where the mistake is for now.
+Most of the time i'm not passing the if check when i compare it to my file length... I'm full time on debugging mode today, i don't see where the mistake is for now. Here is my print trace for the code above:
+
+![Sans titre](https://github.com/Khabibulix/Mono-Python/assets/80721211/5f591ea2-d418-4836-9368-30fcc3194e57)
+
 
 
 

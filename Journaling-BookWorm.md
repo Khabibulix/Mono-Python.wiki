@@ -138,6 +138,10 @@ Most of the time i'm not passing the if check when i compare it to my file lengt
 
 ![Sans titre](https://github.com/Khabibulix/Mono-Python/assets/80721211/5f591ea2-d418-4836-9368-30fcc3194e57)
 
+### 25/06/2023
+
+My deletion method is working. I added two tests to make sure that it stays this way. I'll need to add the method into the GUI, this is the last step for this button.
+
 
 
 

@@ -142,6 +142,16 @@ Most of the time i'm not passing the if check when i compare it to my file lengt
 
 My deletion method is working. I added two tests to make sure that it stays this way. I'll need to add the method into the GUI, this is the last step for this button.
 
+### 26/06/2023
+
+Deletion is now fully implemented, i'm working on my updating right now. This is the same process as deletion except that we are asking three times an input to the user which is not very nice of us. Maybe i can code a system which will make it possible to: 
+<ol>
+<li>Click on the book that we want to update</li>
+<li>Modify the book</li>
+<li>Click on update button</li>
+</ol>
+
+This will be a lot less painful, i'll need to check if this is possible in Tkinter and how to do it.
 
 
 

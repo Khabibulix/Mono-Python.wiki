@@ -151,7 +151,7 @@ Deletion is now fully implemented, i'm working on my updating right now. This is
 <li>Click on update button</li>
 </ol>
 
-This will be a lot less painful, i'll need to check if this is possible in Tkinter and how to do it.
+This will be a lot less painful, i'll need to check if this is possible in Tkinter and how to do it, but this is not the functionality the most urgent.
 
 
 

@@ -73,7 +73,7 @@ Currently working on testing my application using pytest mocking. I raised a str
 
 ### 13/06/2023
 
-Problem with Git is fixed, but i didn't understand why, i'll need to relearn Git. Wrote a new test to check my output file path, because it's causing me troubles. My tests on the Library class are not advancig in the right direction yet.
+Problem with Git is fixed, but i didn't understand why, i'll need to relearn Git. Wrote a new test to check my output file path, because it's causing me troubles. My tests on the Library class are not advancing in the right direction yet.
 
 ## Step 2: GUI
 
@@ -87,7 +87,7 @@ A week will be sufficient for coding that, maybe one or two days more to fix dis
 
 ### 15/06/2023
 
-Today, i only made some layout, Tkinter is easy to work with. Below is what is managed to do, it is quite ugly but i'm proud of my placement, the code is not too redundant which add in clarity:
+Today, i only made some layout, Tkinter is easy to work with. Below is what I managed to do, it is quite ugly but i'm proud of my placement, the code is not too redundant which add in clarity:
 
 ![Sans titre](https://github.com/Khabibulix/Mono-Python/assets/80721211/7ec3e760-60d6-4276-982e-ffcf5648c257)
 

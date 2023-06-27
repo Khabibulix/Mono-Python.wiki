@@ -153,5 +153,10 @@ Deletion is now fully implemented, i'm working on my updating right now. This is
 
 This will be a lot less painful, i'll need to check if this is possible in Tkinter and how to do it, but this is not the functionality the most urgent.
 
+### 27/06/2023
+
+I'm getting to the end of the GUI step, i just need to finish the quit button and the search button and it will be good enough. Today, i practiced Regular expressions to make sure that my input is correct and to catch errors correctly. The behaviour is quite normal, tomorrow, i'll need to write some tests for my update method and to work on search method.
+
+Next i'll be learning Django to make my web app.
 
 

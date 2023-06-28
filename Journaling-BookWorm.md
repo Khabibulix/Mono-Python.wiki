@@ -159,4 +159,12 @@ I'm getting to the end of the GUI step, i just need to finish the quit button an
 
 Next i'll be learning Django to make my web app.
 
+### 28/06/2023
+
+I've made searchs about converting my Tkinter project into a Django project but, if i'm listening to this reddit feed, it's not a good idea: <br>
+https://www.reddit.com/r/learnpython/comments/apds22/how_can_i_convert_my_tkinter_gui_application_into/
+
+I'll be moving on to Django learning from now, i'll come back when i'll know just enough to continue.
+
+Today, i finished the GUI, the quit button is OK, i made a quick hunt about unused variables and deleted search_method which was useless in this context.
 

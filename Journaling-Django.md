@@ -1,3 +1,5 @@
+##Learning basics
+
 ### 28/06/2023
 
 Today i learned Django basics, i worked on my project structure and on what to commit. I assume it's not relevant to post admin infos, it's not really serious for a simple hello_world but it will be on a more advanced project. 

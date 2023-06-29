@@ -10,5 +10,5 @@ I learned about MVC and how Django organizes its source code:
 
 ### 29/06/2023
 
-I'm a little bit confused by my practice on <u>Django beginners</u>, i don't understand the need of two urls.py files, one in our app and another in our project... I am now able to display my first Hello World with Django.
+I'm a little bit confused by my practice on <u>Django beginners</u>, i don't understand the need of two urls.py files, one in our app and another in our project... I am now able to display my first Hello World with Django, next i'll learn about templates.
 

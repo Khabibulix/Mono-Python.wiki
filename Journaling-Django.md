@@ -12,3 +12,9 @@ I learned about MVC and how Django organizes its source code:
 
 I'm a little bit confused by my practice on <u>Django beginners</u>, i don't understand the need of two urls.py files, one in our app and another in our project... I am now able to display my first Hello World with Django, next i'll learn about templates.
 
+### 30/06/2023
+
+Currently learning best practices of committing secret keys to a Github repo with this site: <br>
+https://shorturl.at/fpuQV
+
+Templates tags in Django are syntaxically similar to Flask's, i think i remember the {%block content%}. For now, we'll be moving on to a more difficult project, with a database this time. I'm beginning to understand the Django setup and what it needs.

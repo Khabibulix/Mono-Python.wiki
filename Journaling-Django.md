@@ -25,3 +25,7 @@ Today, i'm learning about databases and playing with the admin login page.
 ![Sans titre](https://github.com/Khabibulix/Mono-Python/assets/80721211/da338e9d-f18e-4067-9831-b2de7c89e41a)
 
 A model, after creation, should be registered. If not, the admin can't "access" the model. I learned about differents tests while following along with the second project. The next one, the blog will be more complex, i'll be dealing with CSS static files. I think i'll keep the structure to improve it next.
+
+### 02/07/2023
+
+Not much too say, i learned to link CSS and Django using templates. It's quite easy, but i copied the styling from the book. I'll make the project like i want when i'll be more fluent.

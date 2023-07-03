@@ -29,3 +29,10 @@ A model, after creation, should be registered. If not, the admin can't "access" 
 ### 02/07/2023
 
 Not much too say, i learned to link CSS and Django using templates. It's quite easy, but i copied the styling from the book. I'll make the project like i want when i'll be more fluent.
+
+### 03/07/2023
+
+Basic skeleton for blog is now complete, the final render is ugly but it's easy to fix. Learning about forms now, i understand more and more how Django works.
+
+![Sans titre](https://github.com/Khabibulix/Mono-Python/assets/80721211/6646ac46-8bb9-4483-9901-9b9d82564293)
+

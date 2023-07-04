@@ -36,3 +36,6 @@ Basic skeleton for blog is now complete, the final render is ugly but it's easy 
 
 ![Sans titre](https://github.com/Khabibulix/Mono-Python/assets/80721211/6646ac46-8bb9-4483-9901-9b9d82564293)
 
+### 04/07/2023
+
+Finishing CRUD for Blog Project, now attacking authentification. Tests for now are failing, i'll need to figure why later when i'll make the project for myself.

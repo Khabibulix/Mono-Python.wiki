@@ -1,4 +1,4 @@
-## Learning basics
+## Django for Beginners projects
 
 ### 28/06/2023
 
@@ -38,4 +38,4 @@ Basic skeleton for blog is now complete, the final render is ugly but it's easy 
 
 ### 04/07/2023
 
-Finishing CRUD for Blog Project, now attacking authentification. Tests for now are failing, i'll need to figure why later when i'll make the project for myself.
+Finishing CRUD for Blog Project, now attacking authentification. Tests for now are failing, i'll need to figure why later when i'll make the project for myself. Blog project is now finished, i'll be learning about custom user model next in a new project.

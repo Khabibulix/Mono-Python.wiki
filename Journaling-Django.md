@@ -47,3 +47,6 @@ First migration after custom user model raises error, i'll need to fix it before
 ![Sans titre](https://github.com/Khabibulix/Mono-Python/assets/80721211/f15808d2-5f56-430a-a0ea-352bd088c108)
 
 https://shorturl.at/btBS7 made the job.
+
+The project continues to explode, now, when i created my superuser, i'm raising this error:
+![Sans titre](https://github.com/Khabibulix/Mono-Python/assets/80721211/0ae09e6d-c2f4-4da8-88a2-df18bd3f827c)

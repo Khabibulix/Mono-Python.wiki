@@ -52,3 +52,7 @@ The project continues to explode, now, when i created my superuser, i'm raising 
 ![Sans titre](https://github.com/Khabibulix/Mono-Python/assets/80721211/0ae09e6d-c2f4-4da8-88a2-df18bd3f827c)
 
 Don't know if that's the optimal solution but i deleted my migration files and my db and remade it from scratch. It's working now.
+
+### 06/07/2023
+
+Finishing one app, writing tests, i'm becoming more and more comfortable with Django. Beginning Bootstrap setup which is not my first concern for now.
